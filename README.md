@@ -87,3 +87,33 @@ SonarQube
    ↓
 Build
 ```
+## Evidências da análise de qualidade
+
+### Pipeline
+
+Execução completa do pipeline de integração contínua,
+incluindo lint, testes unitários, cobertura, análise
+estática de código e build.
+
+![Pipeline](docs/evidencias/pipeline.png)
+
+### SonarQube Scan
+
+Execução da análise estática de código integrada
+ao GitHub Actions.
+
+![SonarQube Scan](docs/evidencias/sonar-scan.png)
+
+### SonarQube
+
+Dashboard do projeto no SonarQube Cloud após a
+execução da análise pelo pipeline.
+
+![SonarQube](docs/evidencias/sonarqube.png)
+
+### Quality Gate
+
+Resultado da avaliação dos critérios de qualidade
+do projeto pelo SonarQube Cloud.
+
+![Quality Gate](docs/evidencias/quality-gate.png)
